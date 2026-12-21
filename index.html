@@ -2,36 +2,51 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>路西法字幕接圖 LuciffarSub | 字幕截圖接成連續對話圖</title>
-<meta name="description" content="路西法字幕接圖 LuciffarSub，字幕截圖接成連續對話圖，免費線上用，圖不上傳。">
+<meta name="description" content="路西法字幕接圖 LuciffarSub，字幕截圖接成連續對話圖，免費線上用，圖不上傳。字幕接圖又稱台詞拼圖、電影字幕長圖。">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#050607;--panel:#101211;--panel2:#151816;--ink:#f4f4f0;--muted:#a7aba5;--faint:#6f746e;--green:#1dff5a;--cyan:#00e5ff;--red:#ff4136;--gold:#f0c040;--gold-dim:#8a6d1f;--line:#2a2e2a}
-*{box-sizing:border-box}body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;margin:0 auto;padding:12px;max-width:1180px;background:var(--bg);color:var(--ink)}
-.mono{font-family:"Share Tech Mono",ui-monospace,Menlo,monospace}
-.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:28px 0 24px}
+:root{--bg:#050607;--panel:#101211;--panel2:#151816;--ink:#f4f4f0;--muted:#a7aba5;--faint:#6f746e;--green:#1dff5a;--cyan:#00e5ff;--red:#ff4136;--gold:#f0c040;--gold-dim:#8a6d1f;--blue:#3ec6ff;--line:#2a2e2a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden}
+.mono{font-family:"Share Tech Mono",ui-monospace,Menlo,monospace}a{color:inherit}
+header{position:sticky;top:0;z-index:50;background:rgba(5,6,7,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--gold-dim)}
+.nav{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:44px;height:44px;object-fit:cover;border-radius:50%;border:1px solid var(--gold-dim)}
+.brand .zh{font-weight:900;font-size:19px;letter-spacing:.06em;line-height:1.1;color:var(--green)}
+.brand .en{color:var(--cyan);font-size:13px;letter-spacing:.08em}
+nav{margin-left:auto;display:flex;gap:4px}nav a{text-decoration:none;font-weight:700;padding:10px 14px;border-bottom:3px solid transparent;color:#d8dbd4}
+nav a:hover{color:var(--gold);border-bottom-color:var(--gold)}
+main{max-width:1180px;margin:0 auto;padding:0 20px 30px}section{scroll-margin-top:96px}
+.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:36px 0 24px}
 .term{background:rgba(16,18,17,.88);border-left:5px solid var(--green);padding:30px 32px 28px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.term .sys{color:var(--faint);font-size:12px;letter-spacing:.18em;margin:0 0 14px}
 .term h1{margin:0;color:var(--green);font-weight:900;font-size:clamp(38px,6vw,62px);letter-spacing:.04em;line-height:1.12;text-shadow:0 0 22px rgba(29,255,90,.45)}
-.term .en-title{display:block;margin:12px 0 0;color:var(--cyan);font-size:clamp(20px,3.2vw,32px);text-shadow:0 0 16px rgba(0,229,255,.4)}
+.term .en-title{display:block;margin:12px 0 0;color:var(--cyan);font-size:clamp(17px,2.6vw,27px);text-shadow:0 0 16px rgba(0,229,255,.4)}
 .term .red{margin:16px 0 0;color:var(--red);font-weight:900;font-size:clamp(16px,2.4vw,20px)}
+.term .sub{margin:10px 0 0;font-size:17px;font-weight:700}.gold{color:var(--gold)}.grn{color:var(--green)}.cyn{color:var(--cyan)}
 .term .ver{margin:12px 0 0;color:var(--muted);font-size:13px;letter-spacing:.12em}
-.logo-wrap{position:relative;display:grid;place-items:center;min-height:340px}
-.logo-wrap img{width:min(480px,88vw);aspect-ratio:1;object-fit:cover;display:block;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 48%,#000 52%,transparent 74%);mask-image:radial-gradient(ellipse 72% 72% at 50% 48%,#000 52%,transparent 74%);filter:drop-shadow(0 0 34px rgba(240,192,64,.28))}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.badge{border:1px solid;padding:5px 12px;border-radius:999px;font-weight:900;font-size:14px}
+.b1{color:var(--gold);border-color:var(--gold)}.b2{color:var(--cyan);border-color:var(--cyan)}.b3{color:var(--green);border-color:var(--green)}.b4{color:#ff7ad9;border-color:#ff7ad9}
+.logo-wrap{position:relative;display:grid;place-items:center}
+.logo-wrap img{width:min(320px,88vw);aspect-ratio:1;object-fit:cover;display:block;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 48%,#000 52%,transparent 74%);mask-image:radial-gradient(ellipse 72% 72% at 50% 48%,#000 52%,transparent 74%);filter:drop-shadow(0 0 34px rgba(240,192,64,.28))}
 .logo-tag{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:12px;letter-spacing:.34em;white-space:nowrap;text-shadow:0 2px 10px #000}
+.sec-head{font-size:28px;font-weight:900;margin:34px 0 14px}.sec-head .gold{color:var(--gold)}
 button{padding:10px 16px;margin:2px;cursor:pointer;background:var(--panel2);color:var(--ink);border:1px solid var(--gold-dim);border-radius:8px;font-weight:700;font-family:inherit}
 button:hover{border-color:var(--gold);color:#ffe08a}
-#export{background:#fff;color:#111;border:0;font-weight:900}
-#export:hover{background:var(--green);color:#111}
+#export{background:#fff;color:#111;border:0;font-weight:900}#export:hover{background:var(--green);color:#111}
 .wrap{display:flex;gap:12px;flex-wrap:wrap}
 .panel{background:var(--panel);padding:14px;border:1px solid var(--line);border-radius:8px;flex:1;min-width:280px}
 .panel h3{color:var(--gold)}
-#list{list-style:none;padding:0;margin:0}
-#list li{padding:8px;border:1px solid var(--line);margin:4px 0;background:var(--panel2);cursor:grab}
+#list{list-style:none;padding:0;margin:0}#list li{padding:8px;border:1px solid var(--line);margin:4px 0;background:var(--panel2);cursor:grab}
 canvas{max-width:100%;background:#222;touch-action:none}
-#drop{border:2px dashed var(--gold-dim);padding:22px;text-align:center;background:var(--panel);border-radius:8px}
-footer a{flex:1;min-width:260px;background:var(--panel)!important;padding:14px;border:1px solid var(--gold-dim);border-radius:8px;text-decoration:none;color:var(--ink)!important}
-footer a b{color:var(--green)}
-@media(max-width:900px){.hero-inner{grid-template-columns:1fr;padding:20px 0;gap:8px}.logo-wrap{order:-1;min-height:0}.logo-wrap img{width:min(340px,80vw)}}
+#drop{border:2px dashed var(--gold-dim);padding:22px;text-align:center;background:var(--panel);border-radius:8px;font-weight:700}
+.tutorial img{width:100%;max-width:760px;display:block;margin:0 auto;border:1px solid var(--gold-dim);border-radius:8px}
+.about p{line-height:1.9;font-size:17px;color:#e8eae4}
+footer{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
+footer a{flex:1;min-width:260px;background:var(--panel);padding:14px;border:1px solid var(--gold-dim);border-radius:8px;text-decoration:none;color:var(--ink)}
+footer a b{color:var(--green)}footer a:hover{border-color:var(--gold)}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr;padding:20px 0;gap:8px}.logo-wrap{order:-1}}
 </style></head><body>
 <script>
 if(location.protocol==='file:' && decodeURIComponent(location.pathname).toLowerCase().includes('index')){
@@ -39,39 +54,46 @@ if(location.protocol==='file:' && decodeURIComponent(location.pathname).toLowerC
   throw new Error('stop');
 }
 </script>
+<header><div class="nav"><a class="brand" href="./"><img src="logo.jpg" alt="" onerror="this.style.display='none'"><span><span class="zh">路西法字幕接圖</span><br><span class="en mono">LuciffarSub</span></span></a>
+<nav><a href="en/" style="color:var(--cyan);font-weight:900">EN</a><a href="https://luciffar.github.io/" target="_blank" rel="noopener" style="color:var(--gold);font-weight:900">路西法遊戲廳</a><a href="https://luciffar.streamlit.app/" target="_blank" rel="noopener" style="color:#ff7ad9;font-weight:900">路西法智庫</a><a href="#tool">開始使用</a><a href="#guide">使用說明</a><a href="#tutorial">教學圖</a></nav></div></header>
+<main>
+<div class="hero-inner"><div class="term"><p class="sys mono">DAWNSTAR STITCH SYSTEM</p><h1>路西法字幕接圖<span class="en-title mono">LuciffarSub: Dawnstar Stitch</span></h1>
+<p class="red">字幕截圖接成連續對話圖</p>
+<p class="sub"><span class="gold">免費線上用</span>，<span class="grn">圖不上傳</span>，<span class="cyn">全部在瀏覽器本機處理</span></p>
+<div class="badges"><span class="badge b1">免費</span><span class="badge b2">免安裝</span><span class="badge b3">圖不上傳</span><span class="badge b4">PNG 輸出</span></div>
+<p class="ver mono">WEB v7</p></div>
+<div class="logo-wrap"><img src="logo.jpg" alt="路西法字幕接圖 Logo" onerror="this.style.display='none'"><span class="logo-tag mono">LUCIFFARSUB</span></div></div>
 
-<div class="hero-inner"><div class="term"><h1>路西法字幕接圖<span class="en-title mono">LuciffarSub: Dawnstar Stitch</span></h1><p class="red">字幕截圖接成連續對話圖：免費線上用，圖不上傳</p><p class="ver mono">WEB v8</p></div><div class="logo-wrap"><img src="logo.jpg" alt="路西法字幕接圖 Logo" onerror="this.style.display='none'" /><span class="logo-tag mono">LUCIFFARSUB</span></div></div>
-<div id="drop">拖入多張截圖到這裡，或 <input type="file" id="files" multiple accept="image/*"></div>
-<p>
-<button id="sortTime">照時間重排</button>
+<section id="tool">
+<div id="drop">拖入多張截圖到這裡，或 <label for="files" style="display:inline-block;padding:8px 16px;background:#fff;color:#111;border-radius:8px;font-weight:900;cursor:pointer">選擇檔案</label><input type="file" id="files" multiple accept="image/*" style="display:none"></div>
+<p><button id="sortTime">照時間重排</button>
 <button id="modeSingle">單線</button><button id="modeDouble">雙線</button>
 <div style="font-size:13px;color:var(--muted);margin-top:2px">一般用單線；影片下緣有黑邊時用雙線切掉黑邊。</div>
-<input type="range" id="ratio" min="5" max="95" value="70" step="0.1">
-<span id="ratioText">70.0%</span>
+<input type="range" id="ratio" min="5" max="95" value="70" step="0.1"><span id="ratioText">70.0%</span>
 下線 <input type="range" id="ratio2" min="5" max="99" value="90" step="0.1">
-<button id="export">輸出 PNG</button>
-<span id="status"></span>
-</p>
+<button id="export">輸出 PNG</button><span id="status"></span></p>
 <div class="wrap">
 <div class="panel"><h3>順序（拖拉排序，第一張保留上半部）</h3><ul id="list"></ul></div>
 <div class="panel"><h3>第一張圖：拖動紅線</h3><canvas id="first"></canvas></div>
 <div class="panel"><h3>即時預覽</h3><canvas id="preview"></canvas></div>
-</div>
+</div></section>
 
-<div class="panel" style="margin-top:12px">
-<h3>使用說明</h3>
-<p>1. 拖入多張截圖，自動照時間排好<br>
-2. 拉紅線到字幕上方（雙線再拉橘線到字幕下方）<br>
-3. 按「輸出 PNG」下載</p>
-<p>排順序：左邊清單可拖拉插隊，或用 ▲▼ 上下移、✕ 刪除，拖亂按照時間重排。<br>
-圖不上傳，全部在瀏覽器本機處理。</p>
-</div>
-<footer style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
-<a href="https://luciffar.github.io/" target="_blank" rel="noopener" style="flex:1;min-width:260px;background:#fff;padding:14px;border-radius:8px;text-decoration:none;color:#222">
-<b>路西法遊戲廳</b><br>LuciffarPlay: Dawnstar Arcade<br>自製小遊戲大廳：免費線上玩，免下載</a>
-<a href="https://luciffar.streamlit.app/" target="_blank" rel="noopener" style="flex:1;min-width:260px;background:#fff;padding:14px;border-radius:8px;text-decoration:none;color:#222">
-<b>路西法智庫：AI破曉晨星戰略指揮總部</b><br>Luciffar AI: Dawnstar Command<br>0基礎驅動AI寫程式架站：功能示範展示</a>
+<section id="guide"><h2 class="sec-head">📜 <span class="gold">使用說明</span></h2>
+<div class="panel"><p>1. 拖入多張截圖，自動照時間排好<br>2. 拉紅線到字幕上方（雙線再拉橘線到字幕下方）<br>3. 按「輸出 PNG」下載</p>
+<p>排順序：左邊清單可拖拉插隊，或用 ▲▼ 上下移、✕ 刪除，拖亂按照時間重排。<br>圖不上傳，全部在瀏覽器本機處理。</p></div></section>
+
+<section id="tutorial" class="tutorial"><h2 class="sec-head">🖼️ <span class="gold">教學圖</span></h2>
+<img src="out.png" alt="字幕接圖教學圖" onerror="this.closest('section').style.display='none'">
+<p style="text-align:center;margin-top:14px"><a href="https://www.youtube.com/watch?v=RmaeHgDIbjI" target="_blank" rel="noopener" style="color:var(--cyan);font-weight:900;text-decoration:none" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--cyan)'">▶ 範例影片：Charade (1963) 謎中謎｜奧黛麗赫本、卡萊葛倫（公有領域）</a></p></section>
+
+<section class="about"><h2 class="sec-head">🎬 <span class="gold">什麼是字幕接圖</span></h2>
+<div class="panel"><p><span class="gold"><b>字幕接圖</b></span>（又稱<span class="gold"><b>台詞拼圖</b></span>、<span class="gold"><b>電影字幕長圖</b></span>）是將多張影片截圖的「<span class="cyn"><b>底部字幕區域</b></span>」垂直拼接成一張長圖的做法，首張通常保留完整畫面，後續僅留字幕條，常用於<span class="grn"><b>整理金句</b></span>、<span class="grn"><b>劇情回顧</b></span>或<span class="grn"><b>製作梗圖</b></span>。</p></div></section>
+
+<footer>
+<a href="https://luciffar.github.io/" target="_blank" rel="noopener"><b>路西法遊戲廳</b><br>LuciffarPlay: Dawnstar Arcade<br>自製小遊戲大廳：免費線上玩，免下載</a>
+<a href="https://luciffar.streamlit.app/" target="_blank" rel="noopener"><b>路西法智庫：AI破曉晨星戰略指揮總部</b><br>Luciffar AI: Dawnstar Command<br>0基礎驅動AI寫程式架站：功能示範展示</a>
 </footer>
+</main>
 <script>
 let items=[]; // {file,img,url}
 let ratio=0.70; let ratio2=0.90; let mode='single';
@@ -178,8 +200,9 @@ $('modeDouble').onclick=()=>setMode('double');
 $('files').onchange=e=>addFiles(e.target.files);
 $('sortTime').onclick=sortTime;
 const drop=$('drop');
-drop.ondragover=e=>e.preventDefault();
-drop.ondrop=e=>{e.preventDefault();addFiles(e.dataTransfer.files);};
+window.addEventListener('dragover',e=>{e.preventDefault();drop.style.borderColor='var(--green)';});
+window.addEventListener('dragleave',e=>{if(!e.relatedTarget)drop.style.borderColor='';});
+window.addEventListener('drop',e=>{e.preventDefault();drop.style.borderColor='';if(e.dataTransfer.files.length)addFiles(e.dataTransfer.files);});
 $('export').onclick=()=>{
   const out=stitchCanvas(); if(!out)return alert('先拖入截圖');
   const d=new Date(), pad=n=>String(n).padStart(2,'0');
@@ -189,3 +212,4 @@ $('export').onclick=()=>{
 };
 setMode('single');
 </script></body></html>
+</body></html>
