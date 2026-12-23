@@ -28,11 +28,11 @@
 body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden}
 .mono{font-family:"Share Tech Mono",ui-monospace,Menlo,monospace}a{color:inherit}
 header{position:sticky;top:0;z-index:50;background:rgba(5,6,7,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--gold-dim)}
-.nav{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.nav{max-width:1440px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:44px;height:44px;object-fit:cover;border-radius:50%;border:1px solid var(--gold-dim)}
 .brand .zh{font-weight:900;font-size:19px;letter-spacing:.06em;line-height:1.1;color:var(--green)}
 .brand .en{color:var(--cyan);font-size:13px;letter-spacing:.08em}
-.nav-left{margin-left:6px}nav{margin-left:auto;display:flex;gap:4px}nav a{text-decoration:none;font-weight:700;padding:10px 14px;border-bottom:3px solid transparent;color:#d8dbd4}
+.nav-left{margin-left:6px}nav{margin-left:auto;display:flex;gap:4px}nav a{text-decoration:none;font-weight:700;padding:10px 8px;white-space:nowrap;border-bottom:3px solid transparent;color:#d8dbd4}
 nav a:hover{color:var(--gold);border-bottom-color:var(--gold)}
 main{max-width:1180px;margin:0 auto;padding:0 20px 30px}section{scroll-margin-top:96px}
 .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:36px 0 24px}
@@ -63,6 +63,7 @@ canvas{max-width:100%;background:#222;touch-action:none}
 footer{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
 footer a{flex:1;min-width:260px;background:var(--panel);padding:14px;border:1px solid var(--gold-dim);border-radius:8px;text-decoration:none;color:var(--ink)}
 footer a b{color:var(--green)}footer a:hover{border-color:var(--gold)}
+@media(min-width:901px){.nav{flex-wrap:nowrap}.brand{flex-shrink:0}}
 @media(max-width:900px){.hero-inner{grid-template-columns:1fr;padding:20px 0;gap:8px}.logo-wrap{order:-1}}
 </style></head><body>
 <script>
@@ -78,7 +79,7 @@ if(location.protocol==='file:' && decodeURIComponent(location.pathname).toLowerC
 <p class="red">Stitch subtitle screenshots into one dialogue image</p>
 <p class="sub"><span class="gold">Free online</span>，<span class="grn">images never uploaded</span>，<span class="cyn">everything runs locally in your browser</span></p>
 <div class="badges"><span class="badge b1">Free</span><span class="badge b2">No install</span><span class="badge b3">Drag &amp; drop</span><span class="badge b4">PNG export</span></div>
-<p class="ver mono">WEB EN v7</p></div>
+<p class="ver mono">WEB EN v8</p></div>
 <div class="logo-wrap"><img src="../logo.jpg" alt="Luciffar Subtitle Stitch Logo" onerror="this.style.display='none'"><span class="logo-tag mono">LUCIFFARSUB</span></div></div>
 
 <section id="tool">
